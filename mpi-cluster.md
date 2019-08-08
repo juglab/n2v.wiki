@@ -15,7 +15,7 @@
 **3.** Run the training script (here we use Romina's data):
 	`trainN2V.py --dataPath='/lustre/projects/juglab/n2vScripts/data/Romina/' --fileName='MTfmi_25deg_181020_SD4-001-hyper.tif' --dims=TZYX --patchSizeZ=16 --batchSize=8`
   
-Tip: This will calculated for a couple of hours. If you only want to quickly try the method you can reduce computation time at the cost of reduced quality by using `--stepsPerEpoch=5`.
+Tip: This will calculate for a couple of hours. If you only want to quickly try the method you can reduce computation time at the cost of reduced quality by using `--stepsPerEpoch=5`.
 
 The `--dataPath` should point to a directory with images. With `--fileName` you can choose which files you want to open as training and validation data. If you do `--fileName=*.tif`, which is the default, it will use all tifs in the directory. With `--dims` you have to specify the order of the dimension in your images, where `--dims=ZYX` is for a single channel 3D stack.
 A 2D image would be `--dims=YX`, a multi channel stack `--dims=ZYXC` or a multi channel image `--dims=YXC`.
