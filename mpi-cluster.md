@@ -26,7 +26,7 @@ Currently time series or movies are not supported, so I cropped one frame from R
 For a quick description of the other parameters you can run `python3 trainN2V.py -h`.
 
 **5.** Run the prediction script:
-	`predictN2V.py --dataPath='/lustre/projects/juglab/n2vScripts/data/Romina/' --fileName='MTfmi_25deg_181020_SD4-001-hyper.tif' --dims=TZYX --output=result.tif --tile=3`
+	`predictN2V.py --dataPath='/lustre/projects/juglab/n2vScripts/data/Romina/' --fileName='MTfmi_25deg_181020_SD4-001-hyper.tif' --dims=TZYX --tile=3`
   
 The flags `--dataPath` and `--fileName` work as above, specifying, which images should be precessed. `--dims=ZYX` is as above.
 With `--output=result.tif` you can specify a path and filename for your results to be saved.
