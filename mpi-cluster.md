@@ -1,6 +1,7 @@
 # How to run Noise2Void on the MPI cluster:
 ## 1: Setting it up on your account:
 **1.** Log into the cluster
+
 **2.** Install noise2void, this has become a lot easier. Type:
 	`pip3 install --user n2v`
 
