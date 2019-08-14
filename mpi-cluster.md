@@ -36,9 +36,9 @@ You can use `predictN2V.py` without parameters to get a description of all param
 	`module load cuda/9.0.176`
   
 **2.** Create a text file (name it e.g. `trainn2v.sh`) that holds the command and all its parameters. To train a network as above the file should look like this:
-`#!/bin/sh
-python3 trainN2V.py --dataPath='/lustre/projects/juglab/n2vScripts/data/Romina/' --fileName='MTfmi_25deg_181020_SD4-001.tif' --dims=ZYX --validationFraction=2 --patchSizeZ=16 --batchSize=8
-`
+> #!/bin/sh
+> python3 trainN2V.py --dataPath='/lustre/projects/juglab/n2vScripts/data/Romina/' --fileName='MTfmi_25deg_181020_SD4-001.tif' --dims=ZYX --validationFraction=2 --patchSizeZ=16 --batchSize=8
+
 To submit a job for prediction you would have to change the file accordingly (see above).
 
 **3.**
